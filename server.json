@@ -8,12 +8,12 @@
     "source": "github"
   },
   "websiteUrl": "https://webmatrices.com/mcpbrowser",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/Bishwas-py/mcpbrowser/releases/download/v0.16.0/mcpbrowser-0.16.0.mcpb",
-      "fileSha256": "fcf48717090ef9cc700e5a04c4158bc7d4592afa30a3a74151d1a482b0b49eaa",
+      "identifier": "https://github.com/Bishwas-py/mcpbrowser/releases/download/v0.16.1/mcpbrowser-0.16.1.mcpb",
+      "fileSha256": "5f2a7ad8fa8c7770c65d55b3815921410eed1759f900271f41781ca46458819b",
       "transport": {
         "type": "stdio"
       }
